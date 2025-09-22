@@ -1,0 +1,7 @@
+data/
+__pycache__/
+*.pt
+*.ckpt
+*.onnx
+.DS_Store
+exp/runs/
