@@ -15,9 +15,12 @@ The focus was on **vision-based AI techniques** for intelligent traffic safety, 
 
 ## 📂 Repository Structure
 - `docs/` – Collected documents and results
-  - `docs/capstone/` : Capstone Design reports & presentations
-  - `docs/aiot/` : AIoT Service Contest materials
-  - `docs/hanium/` : Hanium ICT Contest reports & certificates
+  - `docs/contests/` : Competition-related materials
+    - `docs/contests/aiot/` : AIoT Service Contest materials
+    - `docs/contests/capstone/` : Capstone Design reports & presentations
+    - `docs/contests/hanium/` : Hanium ICT Contest reports & certificates
+  - `docs/awards/` : Certificates and awards
+  - `docs/research_logs/` : Research participation logs and reports
   - `docs/journal/` : Academic paper drafts & published versions
 - `links.md` – Links to spoke repositories
 - `README.md` – This overview

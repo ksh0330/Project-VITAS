@@ -5,3 +5,9 @@ __pycache__/
 *.onnx
 .DS_Store
 exp/runs/
+
+# Large files (over 50MB)
+Docs/contests/AIoT/aiot_presentation_demo.mp4
+Docs/contests/AIoT/vitas_aiot_presentation.pptx
+Docs/contests/Capstone/university_capstone_demo.mp4
+Docs/contests/Hanium/hanium_ict_contest_demo_0902.mp4
