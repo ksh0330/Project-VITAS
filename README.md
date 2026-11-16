@@ -14,17 +14,18 @@ The focus was on **vision-based AI techniques** for intelligent traffic safety, 
 ---
 
 ## 📂 Repository Structure
-- `docs/` – Collected documents and results
-  - `docs/contests/` : Competition-related materials
-    - `docs/contests/aiot/` : AIoT Service Contest materials
-    - `docs/contests/capstone/` : Capstone Design reports & presentations
-    - `docs/contests/hanium/` : Hanium ICT Contest reports & certificates
-  - `docs/awards/` : Certificates and awards
-  - `docs/research_logs/` : Research participation logs and reports
-  - `docs/journal/` : Academic paper drafts & published versions
-- `links.md` – Links to spoke repositories
+- [`Docs/`](Docs) – Collected documents and results
+  - [`Docs/contests/`](Docs/contests) : Competition-related materials
+    - [`Docs/contests/AIoT/`](Docs/contests/AIoT) : AIoT Service Contest summary, slides, and presentation photos
+    - [`Docs/contests/Capstone/`](Docs/contests/Capstone) : Capstone Design final report & presentation
+    - [`Docs/contests/Hanium/`](Docs/contests/Hanium) : Hanium ICT Contest development report & product design spec
+  - [`Docs/awards/`](Docs/awards) : Certificates, awards, and posters
+  - [`Docs/research_logs/`](Docs/research_logs) : Research participation logs (1–13)
+  - [`Docs/journal/`](Docs/journal) : Published journal paper
+- [`links.md`](links.md) – Links to spoke repositories
 - `README.md` – This overview
-- `tools/` – Auxiliary scripts for repository organization (optional)
+
+Project summary page: [ksh0330.github.io/projects/vitas](https://ksh0330.github.io/projects/vitas/)
 
 ---
 
